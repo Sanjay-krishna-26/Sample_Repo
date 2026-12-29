@@ -1,0 +1,5 @@
+Interview question: What is a merge conflict?
+
+A merge conflict occurs when Git cannot automatically combine changes, usually because different branches modify overlapping parts of a file.
+
+To resolve it:

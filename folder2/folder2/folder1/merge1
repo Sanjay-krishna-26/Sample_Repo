@@ -1,0 +1,13 @@
+git is different, github is different
+.Git bash is the terminal which communicate's towands the github
+git is different, github is different
+.Git bash is the terminal which communicate's towands the github
+git push origin main
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (5/5), done.
+Writing objects: 100% (5/5), 664 bytes | 664.00 KiB/s, done.
+Total 5 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Sanjay-krishna-26/Sample_Repo.git
+   8fff616..2d41c93  main -> main
